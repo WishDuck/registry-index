@@ -523,7 +523,7 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/Patchmods/BN_Arcana_Cata++_Patch",
-    "version": "2026.11.10-46982a6",
+    "version": "2026.12.3-8457e23",
     "yanked": {
       "reason": "Replaced by mod_interactions."
     },
@@ -535,7 +535,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-      "commit_sha": "46982a63da25b064c8d0fdee9b68c23dccc1f671",
+      "commit_sha": "8457e231057e14b99769336ba04689914800bd81",
       "extract_path": "Patchmods/BN_Arcana_Cata++_Patch"
     },
     "categories": [
@@ -548,7 +548,7 @@
       "branch": "master"
     },
     "parent": "arcana",
-    "last_updated": "2026-11-10T05:07:41.107Z"
+    "last_updated": "2026-12-03T22:45:33.791Z"
   },
   {
     "schema_version": "1.0",
@@ -1609,7 +1609,7 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/Patchmods/BN_Cata++_ExoticAmmo_Patch",
-    "version": "2026.11.10-46982a6",
+    "version": "2026.12.3-8457e23",
     "yanked": {
       "reason": "Replaced by mod_interactions."
     },
@@ -1621,7 +1621,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-      "commit_sha": "46982a63da25b064c8d0fdee9b68c23dccc1f671",
+      "commit_sha": "8457e231057e14b99769336ba04689914800bd81",
       "extract_path": "Patchmods/BN_Cata++_ExoticAmmo_Patch"
     },
     "categories": [
@@ -1634,7 +1634,7 @@
       "branch": "master"
     },
     "parent": "cata",
-    "last_updated": "2026-11-10T05:07:38.178Z"
+    "last_updated": "2026-12-03T22:45:31.000Z"
   },
   {
     "schema_version": "1.0",
@@ -1647,14 +1647,14 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/tree/master/nocts_cata_mod_BN",
-    "version": "2026.11.10-46982a6",
+    "version": "2026.12.3-8457e23",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/Noctifer-de-Mortem/nocts_cata_mod/archive/refs/heads/master.zip",
-      "commit_sha": "46982a63da25b064c8d0fdee9b68c23dccc1f671",
+      "commit_sha": "8457e231057e14b99769336ba04689914800bd81",
       "extract_path": "nocts_cata_mod_BN"
     },
     "categories": [
@@ -1666,7 +1666,7 @@
       "type": "commit",
       "branch": "master"
     },
-    "last_updated": "2026-11-10T05:07:37.677Z"
+    "last_updated": "2026-12-03T22:45:27.021Z"
   },
   {
     "schema_version": "1.0",
@@ -3428,7 +3428,7 @@
     ],
     "license": "ALL-RIGHTS-RESERVED",
     "homepage": "https://github.com/thelonestander/Lones-Augmented-Arsenal",
-    "version": "2026.11.17-0ab0788",
+    "version": "2026.12.3-133bef0",
     "dependencies": {
       "bn": ">=0.9.1",
       "aftershock": "*",
@@ -3437,7 +3437,7 @@
     "source": {
       "type": "github_archive",
       "url": "https://github.com/thelonestander/Lones-Augmented-Arsenal/archive/refs/heads/main.zip",
-      "commit_sha": "0ab078832ca6d252b3568ff3c5850a7248593ebd"
+      "commit_sha": "133bef0cc79f6ca98b9783970de1feeec1f12947"
     },
     "categories": [
       "content"
@@ -3448,7 +3448,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-11-17T05:39:20.604Z"
+    "last_updated": "2026-12-03T22:45:35.042Z"
   },
   {
     "schema_version": "1.0",
