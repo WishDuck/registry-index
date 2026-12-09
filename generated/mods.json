@@ -917,14 +917,14 @@
     ],
     "license": "CC-BY-SA-3.0",
     "homepage": "https://github.com/RobbieNeko/Battle-Maid-Redux-Plus",
-    "version": "2026.12.8-9c014ac",
+    "version": "2026.12.9-c1a7146",
     "dependencies": {
       "bn": ">=0.9.1"
     },
     "source": {
       "type": "github_archive",
       "url": "https://github.com/RobbieNeko/Battle-Maid-Redux-Plus/archive/refs/heads/main.zip",
-      "commit_sha": "9c014aca9779d8c3aca5db327659d71ad83ba122"
+      "commit_sha": "c1a7146902767c33e39f1feb4aa5cba428b12a88"
     },
     "categories": [
       "content"
@@ -933,7 +933,7 @@
       "type": "commit",
       "branch": "main"
     },
-    "last_updated": "2026-12-08T08:57:36.967Z"
+    "last_updated": "2026-12-09T08:28:29.304Z"
   },
   {
     "schema_version": "1.0",
